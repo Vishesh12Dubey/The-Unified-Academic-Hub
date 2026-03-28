@@ -1,0 +1,31 @@
+# .gitignore for SAGE Portal
+# ─── Python / Django ─────────────────────────────────────────────
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+db.sqlite3
+*.log
+
+# Virtual environment
+backend/venv/
+venv/
+env/
+.env
+
+# Django collected static
+backend/staticfiles/
+backend/media/
+
+# ─── React / Node ────────────────────────────────────────────────
+node_modules/
+build/
+.env.local
+.env.production.local
+.env.development.local
+
+# ─── OS / Editor ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
